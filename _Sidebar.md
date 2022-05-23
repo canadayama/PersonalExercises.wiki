@@ -1,4 +1,4 @@
-# C/C++ Notes
+# C/C++
 # C# Notes
 # Java Notes
 # Python Notes
